@@ -11,8 +11,8 @@ description: Note taking methods and frameworks. I just put all names and thread
 ---
 
 - [[Zettelkasten]] 
-- [[PARA Method]]
-  [[LYT Method]]
+- [[PARA-Method]]
+  [[LYT-Method]]
 - Daily Notes & Interstitial Journaling
 
 | **Aspect**                      | **LYT**                        | **PARA**                                    | **Zettelkasten**                                    |

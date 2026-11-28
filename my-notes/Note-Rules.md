@@ -20,9 +20,9 @@ Actually, I believe the real note's identity comes from these two:
 The title tries to represent these 2(and it tries!). Sometimes it does it well, sometimes not. I can always change the title later when there is a better title. So take it easy...
 
 ## Note Properties
-- `tag`: the only way to categorize my notes. [[Note Tags]]
-- `maturity`: [[Note Maturity]].
-- `status`: to use in TODO base [[Note Status]].
+- `tag`: the only way to categorize my notes. [[Note-Tags]]
+- `maturity`: [[Note-Maturity]].
+- `status`: to use in TODO base [[Note-Status]].
 - `description`: anything that the title of the note can't tell.
 ## Note Body
 **NO RULE!!!** Only for facilitating; there are some templates that can make writing faster:

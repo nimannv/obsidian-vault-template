@@ -16,5 +16,5 @@ To me, there are 3 main challenges in taking notes:
 
 - **How to find and retrieve notes**: After adding notes, I need to be able to find them when they are needed. Otherwise, my notes are pointless in the long term!
 
-- **How to maintain notes**: Notes get old and expire or become unrelated! After that, they are junks that make my environment cluttered. (My solution for this is calculating the [[Note Credit]])
+- **How to maintain notes**: Notes get old and expire or become unrelated! After that, they are junks that make my environment cluttered. (My solution for this is calculating the [[Note-Credit]])
 

@@ -13,6 +13,6 @@ description: Notes credits it with something that shows how much I can rely on t
 Note credit probably should be based on these metrics:
 - Last update
 - Last time I checked it
-- [[Note Maturity]]
+- [[Note-Maturity]]
 
-> For now I'm going to use this [[resources/AI/Note Credit Formula]]
+> For now I'm going to use this [[Note-Credit-Formula]]

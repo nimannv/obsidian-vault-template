@@ -14,6 +14,6 @@ description: What are the main benefits of note taking for me?
 	- When I want to continue thinking about something, **I won't start from the beginning**.
 	- Make the knowledge I build up **easier to review**.
 	- Make it easier to find those parts of my mind that I've forgot.
-		Let's say I have an idea today and I'm taking note of it, but I can't work on it for a while, and it goes into the shadow! And there is no chance to retrieve that idea because I don't know which notes need review! (I try to solve this problem using [[Note Credit]])
+		Let's say I have an idea today and I'm taking note of it, but I can't work on it for a while, and it goes into the shadow! And there is no chance to retrieve that idea because I don't know which notes need review! (I try to solve this problem using [[Note-Credit]])
 
 2. The other benefit of note-taking for me is [[Writing-to-Learn]] something.
