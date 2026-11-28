@@ -39,7 +39,7 @@
   "templates": "LiBookTemplate",
   "resources/AI": "LiBrain",
   "resources/attachments": "LiPaperclip",
-  "Starting Points.base": "LiStar",
-  "Note Credits.base": "LiEye",
-  "TODO.base": "LiKanbanSquare"
+  "TODO.base": "LiKanbanSquare",
+  "Note-Credits.base": "LiEye",
+  "Starting-Points.base": "LiStar"
 }
