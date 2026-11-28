@@ -7,7 +7,7 @@ An opinionated Obsidian vault template pre-configured with community plugins, **
 1. Clone or download this repository.
 2. Open Obsidian and select **Open folder as vault**, then choose this directory.
 3. When prompted, click **Turn on community plugins** to enable the pre-installed plugins and settings in `.obsidian/`.
-4. Open `my-notes/My Note Taking System.md` to read through the included starter notes explaining the system.
+4. Open `my-notes/My-Note-Taking-System.md` to read through the included starter notes explaining the system.
 
 > All plugins, CSS snippets, graph settings, hotkeys, and vault paths listed below are already pre-configured in `.obsidian/`. You only need to adjust them manually if you want to customize the defaults or recreate the setup from scratch.
 
@@ -17,8 +17,8 @@ An opinionated Obsidian vault template pre-configured with community plugins, **
 
 ```text
 .
-├── Starting Points.base    # Card view of #starting_point entry notes
-├── Note Credits.base       # Table view ranking notes by freshness/maturity credit
+├── Starting-Points.base    # Card view of #starting_point entry notes
+├── Note-Credits.base       # Table view ranking notes by freshness/maturity credit
 ├── TODO.base               # Kanban board of notes grouped by status
 ├── my-notes/               # Default location for all notes (flat structure)
 ├── resources/
@@ -35,13 +35,13 @@ An opinionated Obsidian vault template pre-configured with community plugins, **
 
 ## Bases & Dashboards
 
-The vault uses Obsidian's **Bases** core plugin to surface and manage notes in `my-notes/`:
+The vault uses Obsidian's **Bases** core plugin as the entry point for three core workflows across `my-notes/`:
 
-| Base | View Type | Purpose |
-| --- | --- | --- |
-| `Starting Points.base` | Cards | Displays notes tagged with `#starting_point` as entry points into your vault, showing `status`, `maturity`, and `tags`. |
-| `Note Credits.base` | Table | Computes a **Credit** score (`0–100`) for every note based on its `maturity` and how recently it was `updated` and `viewed` (using a half-life decay formula), sorted ascending so stale notes surface first. |
-| `TODO.base` | Kanban | Groups notes by `status` (`to activate` → `active` → `suspend` → `inactive`) with each card displaying its `credit`, `description`, and `maturity`. |
+| Base | View Type | Workflow | Purpose |
+| --- | --- | --- | --- |
+| `Starting-Points.base` | Cards | Reviewing notes | Displays notes tagged with `#starting_point` as entry points into your vault, showing `status`, `maturity`, and `tags`. |
+| `TODO.base` | Kanban | Continuing work | Groups notes by `status` (`to activate` → `active` → `suspend` → `inactive`) with each card displaying its `credit`, `description`, and `maturity`. |
+| `Note-Credits.base` | Table | Maintaining notes | Computes a **Credit** score (`0–100`) for every note based on its `maturity` and how recently it was `updated` and `viewed` (using a half-life decay formula), sorted ascending so stale notes surface first. |
 
 ---
 
@@ -59,13 +59,13 @@ Press `Cmd+Shift+T` (macOS) or `Ctrl+Shift+T` (Windows/Linux) to insert a templa
 ### Usage Conventions
 
 - **Flat notes vs. resources:** All notes (ideas, people, topics, MOCs) live together in `my-notes/`. External references and attachments that you don't author directly go in `resources/`.
-- **Maturity (`maturity`):** Tracks how developed an idea is (`baby` → `young` → `adult` → `elderly`), updated via **Metadata Menu**. Higher maturity gives a note a higher maximum credit (`25` / `50` / `75` / `100`) and a longer decay half-life (`7` / `30` / `90` / `365` days) in `Note Credits.base`.
+- **Maturity (`maturity`):** Tracks how developed an idea is (`baby` → `young` → `adult` → `elderly`), updated via **Metadata Menu**. Higher maturity gives a note a higher maximum credit (`25` / `50` / `75` / `100`) and a longer decay half-life (`7` / `30` / `90` / `365` days) in `Note-Credits.base`.
 - **Status (`status`):** Drives the `TODO.base` Kanban board:
   - `to activate`: There is something to do in the note.
   - `active`: Actively working or thinking on it.
   - `suspend`: Has work remaining, but waiting on something else.
   - `inactive`: No active plan to work on it.
-- **Starting points (`#starting_point`):** Tag top-level or entry-point notes with `#starting_point` to display them in `Starting Points.base` and highlight them in Graph View.
+- **Starting points (`#starting_point`):** Tag top-level or entry-point notes with `#starting_point` to display them in `Starting-Points.base` and highlight them in Graph View.
 
 ---
 
