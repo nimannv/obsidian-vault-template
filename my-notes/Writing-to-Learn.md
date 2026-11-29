@@ -9,8 +9,6 @@ updated: 2026-11-28T13:55:52+01:00
 viewed: 2026-11-28T13:55:52+01:00
 description: How to learn somthing by writing about that.
 ---
-
-
 Initial Idea: 
 - [[emig-writing-as-a-mode-of-learning.pdf]]
 A book about it:
