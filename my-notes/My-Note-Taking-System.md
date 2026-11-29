@@ -32,6 +32,8 @@ I don't create or edit them. I only add them and use them to create my notes.
 
 > Let's say I bought a book and put it on my bookshelf. What does it mean?! nothing! So far, I just made it available for my mind! But it doesn't mean anything till I open it, read it, and it creates some ideas/notes in my mind/vault. And then after that, those ideas are not that book anymore! Those are my ideas, my understanding, and they are in my mind (linked to that book on my bookshelf).
 
+[[Note-Resources]]
+
 ## Workflows
 I have 3 bases; each one is the first stage of 3 workflows:
 - [[Starting-Points-BASE]]: To review notes

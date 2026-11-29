@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiPaperclip",
       "LiKanbanSquare",
       "LiKanban",
       "LiEye",
-      "LiStar",
-      "LiRoad"
+      "LiStar"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -41,5 +41,6 @@
   "resources/attachments": "LiPaperclip",
   "TODO.base": "LiKanbanSquare",
   "Note-Credits.base": "LiEye",
-  "Starting-Points.base": "LiStar"
+  "Starting-Points.base": "LiStar",
+  "resources/Clipping": "LiPaperclip"
 }
