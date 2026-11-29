@@ -23,3 +23,5 @@ Anyway, I don't want to deal with any of them!
 I'm a lazy (not so smart) guy who wants to have a simple and easy note-taking system to use [[Note-Taking-Benefits]].
 
 Am I asking for too much? Maybe. But this is what I want, so let's give it a [try](My-Note-Taking-System.md)!
+
+> Later maybe I spend some time on this [idea](Blog-Builder) to add an script to create my desired blog from my notes
