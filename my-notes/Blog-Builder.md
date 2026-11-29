@@ -15,4 +15,4 @@ and then using that script I can create an static website from my public notes t
 
 ---
 # To Do:
-- [ ] How it wokrs?
+- [ ] How it works?

@@ -24,4 +24,4 @@ I'm a lazy (not so smart) guy who wants to have a simple and easy note-taking sy
 
 Am I asking for too much? Maybe. But this is what I want, so let's give it a [try](My-Note-Taking-System.md)!
 
-> Later maybe I spend some time on this [idea](Blog-Builder) to add an script to create my desired blog from my notes
+> Later maybe I spend some time on this [idea](Blog-Builder.md) to add an script to create my desired blog from my notes
