@@ -23,11 +23,13 @@ An opinionated Obsidian vault template pre-configured with community plugins, **
 ├── my-notes/               # Default location for all notes (flat structure)
 ├── resources/
 │   ├── AI/                 # AI-generated resources and references
+│   ├── Clipping/           # Web clippings (AI chats, blog posts, etc.)
 │   └── attachments/        # Default location for images and attachments
 └── templates/              # Templater templates
     ├── Init.md
     ├── Meeting.md
     ├── Person.md
+    ├── References.md
     └── TODO Section.md
 ```
 
@@ -54,7 +56,8 @@ Press `Cmd+Shift+T` (macOS) or `Ctrl+Shift+T` (Windows/Linux) to insert a templa
 | `Init.md` | Standard note initialization | Prompts for a `description` and adds frontmatter (`tags`, `maturity: baby`, `status: active`, `created`, `updated_count: 0`, `updated`, `viewed`, `description`). Automatically inherits `tags` if the note is linked from a single parent note. |
 | `Person.md` | People & contacts | Adds `tags` frontmatter and a `Contact` table section. |
 | `Meeting.md` | Meeting notes | Prompts for a meeting title and inserts structured `Attendance` and `Meeting Notes` sections. |
-| `TODO Section.md` | Action items | Appends a divider and a `# To Do:` checklist section to the note. |
+| `References.md` | References | Appends a divider and a `# 📚 References:` list section to the note. |
+| `TODO Section.md` | Action items | Appends a divider and a `# 📌 TODO:` checklist section to the note. |
 
 ### Usage Conventions
 
@@ -93,5 +96,5 @@ Press `Cmd+Shift+T` (macOS) or `Ctrl+Shift+T` (Windows/Linux) to insert a templa
 - **Frontmatter Date Manager** (`frontmatter-date-manager`)
   - Automatically maintains `created`, `updated`, `viewed`, and `updated_count` frontmatter fields (excluding `templates/` and `resources/`) using body content hashing.
 - **Iconize** (`obsidian-icon-folder`)
-  - Pre-configured Lucide icons for vault folders (`my-notes`, `resources`, `resources/AI`, `resources/attachments`, `templates`) and `.base` files.
+  - Pre-configured Lucide icons for vault folders (`my-notes`, `resources`, `resources/AI`, `resources/Clipping`, `resources/attachments`, `templates`) and `.base` files.
 - **Editing Toolbar** (`editing-toolbar`) *(optional)*
