@@ -34,13 +34,13 @@
     "debugMode": false,
     "useInternalPlugins": false
   },
-  "my-notes": "LiNotebookPen",
-  "resources": "LiSquareLibrary",
-  "templates": "LiBookTemplate",
-  "resources/AI": "LiBrain",
-  "resources/attachments": "LiPaperclip",
   "TODO.base": "LiKanbanSquare",
   "Note-Credits.base": "LiEye",
   "Starting-Points.base": "LiStar",
-  "resources/Clipping": "LiPaperclip"
+  "my-notes": "LiNotebookPen",
+  "resources": "LiSquareLibrary",
+  "resources/AI": "LiBrain",
+  "templates": "LiBookTemplate",
+  "resources/attachments": "LiPaperclip",
+  "resources/clipping": "LiPaperclip"
 }
