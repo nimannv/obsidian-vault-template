@@ -23,7 +23,7 @@ An opinionated Obsidian vault template pre-configured with community plugins, **
 ├── my-notes/               # Default location for all notes (flat structure)
 ├── resources/
 │   ├── AI/                 # AI-generated resources and references
-│   ├── Clipping/           # Web clippings (AI chats, blog posts, etc.)
+│   ├── clipping/           # Web clippings (AI chats, blog posts, etc.)
 │   └── attachments/        # Default location for images and attachments
 └── templates/              # Templater templates
     ├── Init.md
@@ -96,5 +96,5 @@ Press `Cmd+Shift+T` (macOS) or `Ctrl+Shift+T` (Windows/Linux) to insert a templa
 - **Frontmatter Date Manager** (`frontmatter-date-manager`)
   - Automatically maintains `created`, `updated`, `viewed`, and `updated_count` frontmatter fields (excluding `templates/` and `resources/`) using body content hashing.
 - **Iconize** (`obsidian-icon-folder`)
-  - Pre-configured Lucide icons for vault folders (`my-notes`, `resources`, `resources/AI`, `resources/Clipping`, `resources/attachments`, `templates`) and `.base` files.
+  - Pre-configured Lucide icons for vault folders (`my-notes`, `resources`, `resources/AI`, `resources/clipping`, `resources/attachments`, `templates`) and `.base` files.
 - **Editing Toolbar** (`editing-toolbar`) *(optional)*
