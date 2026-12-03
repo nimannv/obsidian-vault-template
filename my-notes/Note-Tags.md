@@ -11,4 +11,4 @@ description: How to use tags in my notes
 ---
 ---
 # To Do:
-- [ ] Explain what is the tag definition and usage in the system
+- [ ] Explain the tag definition and usage in the system
