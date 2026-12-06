@@ -1,7 +1,6 @@
 ---
 tags:
-  - note_taking
-  - starting_point
+  - website
 maturity: baby
 status: active
 created: 2026-12-03T19:24:22+01:00
@@ -10,9 +9,12 @@ updated: 2026-12-03T19:24:22+01:00
 viewed: 2026-12-03T19:24:22+01:00
 description: Blog pages templates
 ---
-- Post Page (notes)
-- Home Page
-- ....
+![[Blog-Home-Page]]
+
+![[Blog-Tag-Page]]
+
+![[Blog-Post-Page]]
+
 
 ---
 # 📌 TODO:
