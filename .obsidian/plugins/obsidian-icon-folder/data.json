@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiBook",
       "LiPaperclip",
       "LiKanbanSquare",
       "LiKanban",
-      "LiEye",
-      "LiStar"
+      "LiEye"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -42,5 +42,6 @@
   "resources/AI": "LiBrain",
   "templates": "LiBookTemplate",
   "resources/attachments": "LiPaperclip",
-  "resources/clipping": "LiPaperclip"
+  "resources/clipping": "LiPaperclip",
+  "resources/books": "LiBook"
 }
