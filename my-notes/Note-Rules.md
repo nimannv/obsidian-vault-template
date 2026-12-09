@@ -33,6 +33,10 @@ The title tries to represent these 2(and it tries!). Sometimes it does it well, 
 - **Person**: to create the body of the note about a person.
 - **TODO**: to add a TODO section to a note.
 
+## Note Templates
+These are templates I use to make creating notes easier:
+- **Init**: for initializing a normal note
+
 ---
 # 📌 TODO:
 - [ ] How do I want to make it easier to create a unique note title? 
